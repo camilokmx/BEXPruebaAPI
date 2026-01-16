@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/src/">
+    <File Path=".gitignore" />
+    <File Path="README.txt" />
+    <Project Path="BEXPrueba.API/BEXPrueba.API.csproj" />
+    <Project Path="BEXPrueba.Application/BEXPrueba.Application.csproj" />
+    <Project Path="BEXPrueba.Domain/BEXPrueba.Domain.csproj" />
+    <Project Path="BEXPrueba.Infrastructure/BEXPrueba.Infrastructure.csproj" />
+  </Folder>
+</Solution>
